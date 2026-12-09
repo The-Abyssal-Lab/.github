@@ -1,17 +1,23 @@
-# The Abyssal Lab
+# Abyssal Lab
 
-Exploring the depths of innovation.
+*Exploring the depths of innovation.*
 
-The Abyssal Lab is an independent creative technology brand focused on building innovative digital products.
+Abyssal Lab is a personal space for curiosity, creativity, and building things.
 
-We explore ideas, develop practical solutions, and turn ambitious concepts into functional software.
+Inspired by the mystery of the deep sea and the endless possibilities of technology, it's where ideas take shape, experiments become projects, and imagination meets engineering.
 
-# Our Projects
+Some ideas start small. Others lead somewhere unexpected. This is where I explore them, learn along the way, and bring them to life.
 
-We build independently developed projects across different areas of technology.
+## What I'm Building
 
-# Follow Our Work
+A collection of independent projects exploring software, web applications, and emerging technologies.
 
-Explore our repositories to discover what we're building.
+Each project is an opportunity to experiment, solve problems, and create something meaningful.
 
-The Abyssal Lab — Exploring the depths of innovation
+## Follow the Journey
+
+Explore the repositories to see what I'm working on. More discoveries lie ahead.
+
+---
+
+*Abyssal Lab — Exploring the depths of innovation.*
